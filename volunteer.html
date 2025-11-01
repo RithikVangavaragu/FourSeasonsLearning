@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Volunteer — Four Seasons Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="https://media.discordapp.net/attachments/1164354978220085318/1434249477291511808/Fourseasonslearning-Photoroom.png?format=webp&quality=lossless&width=799&height=799" alt="logo">
+        <div class="title">Four Seasons Learning</div>
+      </a>
+      <button class="mobile-toggle" aria-label="menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="tutoring.html">Tutoring</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero fade-up">
+      <div class="hero-left">
+        <h1>Volunteer With Us</h1>
+        <p>Help students thrive by sharing your time and skills — flexible schedules welcome.</p>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80" alt="Volunteers helping students">
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="form fade-up">
+        <div class="section-title">Volunteer Application</div>
+        <form action="https://formspree.io/f/xgvppqjg" method="POST">
+          <label for="name">Name</label>
+          <input id="name" class="input" name="Name" type="text" required>
+
+          <label for="email">Email Address</label>
+          <input id="email" class="input" name="Email" type="email" required>
+
+          <label for="availability">When are you available?</label>
+          <select id="availability" class="input select-multiple" name="Availability" required>
+            <option value="everyday">Everyday of the week</option>
+            <option value="weekend">Weekend</option>
+            <option value="weekdays">Weekdays</option>
+            <option value="flexible">Flexible</option>
+            <option value="not_sure">Not sure</option>
+          </select>
+
+          <label for="subject">Which subject would you prefer to help with?</label>
+          <select id="subject" class="input select-multiple" name="Subject" required>
+            <option value="math">Math</option>
+            <option value="science">Science</option>
+            <option value="ila_elar">ILA/ELAR</option>
+            <option value="history">History</option>
+            <option value="flexible">Flexible</option>
+          </select>
+
+          <label for="motivation">Why do you want to volunteer with us?</label>
+          <textarea id="motivation" class="input" name="Motivation" rows="4"></textarea>
+
+          <label for="experience">Relevant Experience</label>
+          <textarea id="experience" class="input" name="Experience" rows="3"></textarea>
+
+          <button class="btn btn-primary" type="submit">Submit Volunteer Form</button>
+          <div class="small">You will receive confirmation from our team. (Demo: submissions go to Formspree)</div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Four Seasons Learning • All rights reserved</footer>
+  <script src="script.js"></script>
+</body>
+</html>

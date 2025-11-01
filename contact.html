@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Four Seasons Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="https://media.discordapp.net/attachments/1164354978220085318/1434249477291511808/Fourseasonslearning-Photoroom.png?format=webp&quality=lossless&width=799&height=799" alt="logo">
+        <div class="title">Four Seasons Learning</div>
+      </a>
+      <button class="mobile-toggle" aria-label="menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="tutoring.html">Tutoring</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero fade-up">
+      <div class="hero-left">
+        <h1>Contact Us</h1>
+        <p>Questions? Partnership requests? Reach out and we’ll respond soon.</p>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80" alt="contact">
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="form fade-up">
+        <div class="section-title">Get in touch</div>
+        <form action="https://formspree.io/f/xgvppqjg" method="POST">
+          <label for="cname">Name</label>
+          <input id="cname" class="input" name="Name" type="text" required>
+
+          <label for="cemail">Email</label>
+          <input id="cemail" class="input" name="Email" type="email" required>
+
+          <label for="cmessage">Message</label>
+          <textarea id="cmessage" class="input" name="Message" rows="5" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <div class="small">We typically reply within 2–3 business days.</div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Four Seasons Learning • All rights reserved</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tutoring — Four Seasons Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="https://media.discordapp.net/attachments/1164354978220085318/1434249477291511808/Fourseasonslearning-Photoroom.png?format=webp&quality=lossless&width=799&height=799" alt="logo">
+        <div class="title">Four Seasons Learning</div>
+      </a>
+      <button class="mobile-toggle" aria-label="menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="tutoring.html">Tutoring</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero fade-up">
+      <div class="hero-left">
+        <h1>Apply to Tutor</h1>
+        <p>Share your knowledge — help K–8 students improve and build confidence.</p>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1200&q=80" alt="Tutor teaching student">
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="form fade-up">
+        <div class="section-title">Tutoring Application</div>
+        <form action="https://formspree.io/f/xgvppqjg" method="POST">
+          <label for="tname">Name</label>
+          <input id="tname" class="input" name="Name" type="text" required>
+
+          <label for="temail">Email Address</label>
+          <input id="temail" class="input" name="Email" type="email" required>
+
+          <label for="tedu">Educational Background</label>
+          <textarea id="tedu" class="input" name="Education" rows="3"></textarea>
+
+          <label for="texp">Teaching or Tutoring Experience</label>
+          <textarea id="texp" class="input" name="Experience" rows="3"></textarea>
+
+          <label for="tsub">Subjects You Can Teach</label>
+          <select id="tsub" class="input select-multiple" name="Subjects" multiple required>
+            <option value="math">Math</option>
+            <option value="ela">English / Language Arts</option>
+            <option value="science">Science</option>
+            <option value="social">Social Studies</option>
+            <option value="history">History</option>
+            <option value="spanish">Spanish</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="tgrade">Preferred Grade Level</label>
+          <select id="tgrade" class="input" name="Grade" required>
+            <option value="k5">Elementary (K–5)</option>
+            <option value="68">Middle School (6–8)</option>
+            <option value="k8">All (K–8)</option>
+          </select>
+
+          <label for="tavail">When are you available?</label>
+          <select id="tavail" class="input" name="Availability" required>
+            <option value="everyday">Everyday of the week</option>
+            <option value="weekend">Weekend</option>
+            <option value="weekdays">Weekdays</option>
+            <option value="flexible">Flexible</option>
+          </select>
+
+          <button class="btn btn-primary" type="submit">Submit Tutoring Form</button>
+          <div class="small">All forms are sent to our team via Formspree.</div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Four Seasons Learning • All rights reserved</footer>
+  <script src="script.js"></script>
+</body>
+</html>
